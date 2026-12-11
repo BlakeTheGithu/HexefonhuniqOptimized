@@ -1,0 +1,6 @@
+﻿  main.cpp
+  timer.cpp
+C:\Users\jerem\source\repos\HexefonhuniqOptimized\HexefonhuniqOptimized\main.cpp(79,23): warning C4018: '<': signed/unsigned mismatch
+  virtual_screen.cpp
+  Generating Code...
+timer.o : fatal error LNK1112: module machine type 'x86' conflicts with target machine type 'x64'

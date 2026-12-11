@@ -1,0 +1,8 @@
+﻿  main.cpp
+C:\Users\jerem\source\repos\HexefonhuniqOptimized\HexefonhuniqOptimized\main.cpp(79,23): warning C4018: '<': signed/unsigned mismatch
+C:\Users\jerem\source\repos\HexefonhuniqOptimized\HexefonhuniqOptimized\main.cpp(206,92): warning C4244: '=': conversion from 'unsigned long' to 'char', possible loss of data
+  Generating code
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 21 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  HexefonhuniqOptimized.vcxproj -> C:\Users\jerem\source\repos\HexefonhuniqOptimized\Release\HexefonhuniqOptimized.exe
